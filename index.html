@@ -6,9 +6,114 @@
     <link rel="stylesheet" href="assets/css/common.css">
     <link rel="stylesheet" href="assets/css/index.css">
     <script src="assets/js/index.js" type="module" defer></script>
-    <title>HortiVault Dashboard</title>
+    <title>HortiVault</title>
 </head>
 <body>
-    <p>HortiVault</p>
+    <div id="app-layout">
+        <aside id="sidebar">
+            <img src="assets/img/HortiVault_Logo.png" alt="">
+            <p id="brand">HortiVault</p>
+            <nav>
+                <ul>
+                    <li>
+                        <a href="./" aria-current="page">
+                            <img src="./assets/img/dashboard.svg" alt="" width="24" height="24">
+                            Dashboard
+                        </a>
+                    </li>
+                    <li>
+                        <a href="./">
+                            <img src="./assets/img/sensoren.svg" alt="" width="24" height="24">
+                            Sensoren
+                        </a>
+                    </li>
+                    <li>
+                        <a href="./">
+                            <img src="./assets/img/events.svg" alt="" width="24" height="24">
+                            Events
+                        </a>
+                    </li>
+                    <li>
+                        <a href="./">
+                            <img src="./assets/img/einstellungen.svg" alt="" width="24" height="24">
+                            Einstellungen
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main id="main-content">
+            <h1>Dashboard</h1>
+            <div id="measurements-container">
+
+                <div class="measurement-card">
+                    <div class="measurement-icon">
+                        <img src="assets/img/lufttemperatur.svg" alt="">
+                    </div>
+
+                    <div class="measurement" id="temperature">
+                        <p>Lufttemperatur</p>
+                        <h3><span class="value">–</span><span class="unit">°C</span></h3>
+                    </div>
+                </div>
+
+                <div class="measurement-card">
+                    <div class="measurement-icon">
+                        <img src="assets/img/luftfeuchtigkeit.svg" alt="">
+                    </div>
+
+                    <div class="measurement" id="humidity">
+                        <p>Luftfeuchtigkeit</p>
+                        <h3><span class="value">–</span><span class="unit">%</span></h3>
+                    </div>
+                </div>
+
+                <div class="measurement-card">
+                    <div class="measurement-icon">
+                        <img src="assets/img/vpd.svg" alt="">
+                    </div>
+
+                    <div class="measurement" id="vpd">
+                        <p>VPD</p>
+                        <h3><span class="value">–</span><span class="unit">kPa</span></h3>
+                    </div>
+                </div>
+
+                <div class="measurement-card">
+                    <div class="measurement-icon">
+                        <img src="assets/img/bodentemperatur.svg" alt="">
+                    </div>
+
+                    <div class="measurement" id="soil-temp">
+                        <p>Bodentemperatur</p>
+                        <h3><span class="value">–</span><span class="unit">°C</span></h3>
+                    </div>
+                </div>
+
+                <div class="measurement-card">
+                    <div class="measurement-icon">
+                        <img src="assets/img/bodenfeuchte.svg" alt="">
+                    </div>
+
+                    <div class="measurement" id="soil-hum">
+                        <p>Bodenfeuchte</p>
+                        <h3><span class="value">–</span><span class="unit">%</span></h3>
+                    </div>
+                </div>
+
+                <div class="measurement-card">
+                    <div class="measurement-icon">
+                        <img src="assets/img/ppfd.svg" alt="">
+                    </div>
+
+                    <div class="measurement" id="ppfd">
+                        <p>PPFD</p>
+                        <h3><span class="value">–</span><span class="unit">µmol/m²/s</span></h3>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
 </body>
 </html>

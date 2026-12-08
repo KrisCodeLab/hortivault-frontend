@@ -1,0 +1,59 @@
+#measurements-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(0.75rem, 1.5vw, 1.5rem);
+    margin-top: 2rem;
+}
+
+.measurement-card {
+    display: flex;
+    align-items: center;
+    gap: clamp(0.75rem, 1.5vw, 1.5rem);
+    padding: clamp(0.875rem, 1.7vw, 1.75rem);
+    background-color: #eee7da;
+    border: 1px solid #d6ccbb;
+    border-radius: 1.25rem;
+    box-shadow: 0 0.25rem 0.75rem rgb(40 29 13 / 10%);
+}
+
+.measurement-icon {
+    display: grid;
+    flex-shrink: 0;
+    place-items: center;
+    width: clamp(2.5rem, 5vw, 5rem);
+    aspect-ratio: 1;
+    background-color: #b6bf9e;
+    border-radius: 1rem;
+}
+
+.measurement-icon img {
+    display: block;
+    width: 65%;
+    height: auto;
+}
+
+.measurement {
+    min-width: 0;
+    padding-inline-start: clamp(0.75rem, 1.35vw, 1.375rem);
+    border-inline-start: 1px solid #bcbca7;
+    overflow-wrap: anywhere;
+}
+
+.measurement p {
+    margin: 0 0 0.5rem;
+    font-size: clamp(0.875rem, 1.35vw, 1.375rem);
+    font-weight: 500;
+}
+
+.measurement h3 {
+    margin: 0;
+    font-size: clamp(1.5rem, 3vw, 3.25rem);
+    line-height: 1.1;
+    font-variant-numeric: tabular-nums;
+}
+
+.measurement .unit {
+    margin-inline-start: 0.3em;
+    font-size: 0.5em;
+    font-weight: 600;
+}
